@@ -4,7 +4,7 @@
   <img src="YOUR_BANNER_IMAGE_URL" width="100%" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Prathiba</h1>
+<h1 align="center">Hi 👋, I'm Sathiya Thurga</h1>
 
 <h3 align="center">
 B.Tech Artificial Intelligence & Data Science Student
