@@ -22,39 +22,58 @@ B.Tech Artificial Intelligence & Data Science Student | Aspiring AI Developer
 
 ---
 
-## 🎯 Areas of Interest
+### 🎯 Areas of Interest
 
-- Artificial Intelligence
-- Machine Learning
-- AI Agent Development
-- Backend Development
-- Problem Solving
-
----
-
-## 🛠️ Technical Skills
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,git,github,vscode"/>
+<p>
+<img src="https://img.shields.io/badge/Backend_Development-FF6B6B?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-008080?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/AI_Agent_Development-007ACC?style=for-the-badge"/>
 </p>
 
 ---
 
-## 🚀 Featured Project
 
-### Medi AI Voice Agent
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=java,python"/>
+</p>
+
+### Web Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css"/>
+</p>
+
+### Tools & Platforms
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+</p>
+
+ 
+---
+
+
+## 🚀 Medi AI Voice Agent
 
 **Purpose:**
-An AI-powered voice agent designed to provide pregnancy care information and support through voice-based interaction.
 
-**Features:**
-- Voice-based interaction
-- AI-powered responses
-- Pregnancy care information
-- User-friendly interface
-- Personalized assistance
+An AI-powered voice agent designed to support pregnancy care through voice-based interaction, symptom tracking, and personalized guidance.
 
----
+**Key Features:**
+
+- 🎙️ Voice-based interaction for a user-friendly experience.
+- 🤰 Collects pregnancy journey and symptom information.
+- 🧠 AI-assisted symptom and risk-level categorization.
+- 🚨 Identifies potential warning signs and recommends appropriate medical attention.
+- 💗 Provides personalized care guidance and follow-up suggestions.
+
+
+**Technologies:**
+
+AI | Voice Agents | Healthcare Technology
+
 
 ## 📊 GitHub Stats
 
@@ -94,6 +113,17 @@ An AI-powered voice agent designed to provide pregnancy care information and sup
 - Grow as an AI professional.
 
 ---
+
+## 🤝 Connect With Me
+
+<p align="center">
+<a href="https://www.linkedin.com/in/sathiya-thurga-7190b541b">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+</p>
+
+---
+
 
 💡 My Motto
 
