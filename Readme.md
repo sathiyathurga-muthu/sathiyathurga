@@ -1,133 +1,108 @@
 
-<!-- PROFILE BANNER -->
-<p align="center">
-  <img src="YOUR_BANNER_IMAGE_URL" width="100%" />
-</p>
-
-<h1 align="center">Hi 👋, I'm Sathiya Thurga</h1>
+<h1 align="center">Hello, I'm Sathiya Thurga 👋</h1>
 
 <h3 align="center">
-B.Tech Artificial Intelligence & Data Science Student
+B.Tech Artificial Intelligence & Data Science Student | Aspiring AI Developer
 </h3>
 
 <p align="center">
-  <b>Learning | Building | Innovating</b>
-</p>
-
-<p align="center">
-  Artificial Intelligence • Data Science • Software Development
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=AI+%26+Data+Science+Student;Exploring+Artificial+Intelligence;Learning+Java+%26+Python;Building+AI-Powered+Projects;Always+Learning+Something+New!" />
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-Hi! I'm sathiya thurga, a B.Tech Artificial Intelligence and Data Science student passionate about technology and innovation.
+- I'm a B.Tech Artificial Intelligence & Data Science student.
+- Interested in Artificial Intelligence and software development.
+- Currently strengthening my programming and technical skills.
+- Learning Java, Python and web development fundamentals.
+- Working on AI-powered projects and exploring new technologies.
+- Passionate about learning, creating and improving my technical knowledge.
 
-- 💻 Interested in C, Java & Web Development.
-- 🤖 Exploring AI & emerging technologies.
-- 🌐 Passionate about building web applications.
-- 🧠 Improving problem-solving and coding skills.
-- ⚙️ Learning Backend Development.
-- 🚀 Building projects and learning new technologies.
-- 🎯 Aspiring AI Professional.
+---
+
+## 🎯 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- AI Agent Development
+- Backend Development
+- Problem Solving
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
-
-<p>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-</p>
-
-**Tools & Technologies**
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
-
-**Areas of Interest**
-
-<p>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Science-008080?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Web_Development-007ACC?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-FF7043?style=for-the-badge"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,python,git,github,vscode"/>
 </p>
 
 ---
 
 ## 🚀 Featured Project
 
-### 🩺 Medi AI – Maternal Healthcare Voice Agent
+### Medi AI Voice Agent
 
 **Purpose:**
+An AI-powered voice agent designed to provide pregnancy care information and support through voice-based interaction.
 
-An AI-powered voice-based healthcare assistance project designed to support pregnant women through interactive voice communication and personalized care guidance.
-
-**Key Features:**
-
-- 🎙️ Voice-based interaction.
-- 🤰 Pregnancy journey and symptom information collection.
-- 🧠 AI-assisted symptom and risk-level categorization.
-- 🚨 Identifies potential warning signs.
-- 💗 Personalized care guidance and follow-up suggestions.
-
-**Risk Categories:**
-- Emergency
-- High Risk
-- Moderate Risk
-- Low Risk
-- No Immediate Risk
-
-**Technologies:** AI | Voice Agents | Healthcare Technology
+**Features:**
+- Voice-based interaction
+- AI-powered responses
+- Pregnancy care information
+- User-friendly interface
+- Personalized assistance
 
 ---
 
-## 🎯 Current Goals
-
-- 💻 Strengthening programming fundamentals in C and Java.
-- 🧩 Improving logical thinking and problem-solving skills.
-- 🚀 Practicing coding consistently and writing efficient programs.
-- 🌐 Developing practical projects in Web Development.
-- 🤖 Building knowledge in AI and Data Science.
-- 📈 Preparing for real-world software development opportunities.
-
----
-
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sathiyathurga-muthu&show_icons=true&theme=default" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sathiyathurga-muthu&show_icons=true&theme=default&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sathiyathurga-muthu&layout=compact&theme=default&hide_border=true"/>
 </p>
 
+---
+
+## 🔥 GitHub Streak
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sathiyathurga-muthu&layout=compact&theme=default" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sathiyathurga-muthu&theme=default&hide_border=true"/>
 </p>
 
 
 ---
 
-## 🌐 Connect With Me
+ 🌱 Currently Learning
 
-<p align="center">
-<a href="YOUR_GITHUB_URL">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-</p>
+- Python Programming
+- Artificial Intelligence
+- Backend Development
+- Data Structures & Algorithms
 
 ---
 
-<h3 align="center">✨ Building Today. Innovating Tomorrow. ✨</h3>
+## 🎯 My Goals
+
+- Improve my programming skills.
+- Build innovative AI projects.
+- Explore real-world applications of AI.
+- Contribute to open-source projects.
+- Gain international experience.
+- Grow as an AI professional.
+
+---
+
+💡 My Motto
+
+"Learning, Building and Growing Every Day."
+
+---
+
+<h3 align="center">Thanks for visiting my profile! ✨</h3>
 
 <p align="center">
-Learning continuously, creating meaningfully, and growing with technology.
+Always curious. Always learning. Always building.
 </p>
